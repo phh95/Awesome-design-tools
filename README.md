@@ -48,6 +48,7 @@ CUTTT：这是一位个人开发者开发的App，可以用来制作四宫格、
 
 
 ## Color 颜色
+[Pik](https://actnow.dev/zh/pik)：原生 macOS 菜单栏屏幕取色器与调色板工具，支持任意像素取色、对比度检测及一键复制 HEX/RGB/OKLCH/CSS 代码。  
 [Adobe Color](https://color.adobe.com/zh/create/color-wheel/?base=2&rule=Custom&selected=2&name=7137adf67a7efa4ef23fffe7ca9ac561e9f92fdd3bde-LJG04Wfw658&mode=rgb&rgbvalues=0.4470588235294118,0.4392156862745098,0.4470588235294118,0.6470588235294118,0.6392156862745098,0.6470588235294118,0.1411764705882353,0.12549019607843137,0.1450980392156863,0.8470588235294118,0.8313725490196079,0.8549019607843137,0.8392156862745098,0.12549019607843137,0.11764705882352941&swatchOrder=0,1,2,3,4)：Adobe 出品的配色工具，可以上传图片拾取配色。  
 [中国色](http://zhongguose.com/)：中国风配色网站。  
 [UiGradients](https://uigradients.com/)：渐变配色网站。  
