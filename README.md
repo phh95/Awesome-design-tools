@@ -120,7 +120,8 @@ CUTTT：这是一位个人开发者开发的App，可以用来制作四宫格、
 [LS.Graphics](https://www.ls.graphics/)：高质量的素材网站，可以找到一些免费的高质量样机。（@林书尼 推荐）  
 
 ## Music 音乐
-[Fugue](https://icons8.com/music)：Icons8旗下的音乐素材网站，可免费下载，商业使用时需附带指向Icons8的链接。  
+[Fugue](https://icons8.com/music)：Icons8旗下的音乐素材网站，可免费下载，商业使用时需附带指向Icons8的链接。
+* [SCloudConvert](https://scloudconvert.com/)：免费的浏览器端 SoundCloud 音频转 MP3 工具，保留曲目标题、艺术家和封面图，无需注册。
 
 ## Openprocessing
 [Electric Sphere](https://www.openprocessing.org/sketch/389855)：毛球生成器，毛线星球生成器，毛绒绒的圆球。附上作者David Crooks的  
