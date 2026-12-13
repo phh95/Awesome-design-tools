@@ -154,6 +154,7 @@ CUTTT：这是一位个人开发者开发的App，可以用来制作四宫格、
 
 
 ## Video 视频
+- [PoseLoop](https://poseloop.app/) - AI 动作控制与热门趋势短视频特效工作室，支持将参考图与动作模板合成为带原声同步的风格化创意短视频。
 [Mixkit](https://mixkit.co/)：免费可商用的视频素材网站。  
 [Pexels](https://www.pexels.com/videos/)：免费的视频素材网站，不过在线预览这个网站的视频需要跳墙。  
 
