@@ -127,6 +127,7 @@ CUTTT：这是一位个人开发者开发的App，可以用来制作四宫格、
 [Openprocessing主页](https://www.openprocessing.org/user/68039)（[@Simon_阿文](https://www.uisdc.com/9-planets-builder) 推荐）   
 
 ## Picture 图片
+- [AI全能看图王 (AI Kantu)](https://github.com/tiyinet/kantu) - 轻量离线 Windows 看图软件，双击即看 PSD/HEIC/RAW/DWG/PDF/CBZ 等 118 种格式；内置离线 OCR 提取图片文字、批量改尺寸转格式、清除 GPS 位置信息。安装包 4.6MB，核心功能免费，无广告不上传。
 [纹理背景生成器](https://halftonepro.com/app/stripes)：纹理背景生成器。  
 [Undraw](http://undraw.co/illustrations)：可商用的免费矢量素材网站，收录了超多流行的Google插画。（@你丫才美工 推荐）    
 [Illustration Gallery](https://gallery.manypixels.co/)：与上面的Undraw类似，全部免费可商用，区别在于这个网站的矢量素材使用了渐变填充，显得更高级。（@优设网 推荐）  
